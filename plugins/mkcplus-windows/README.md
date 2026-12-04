@@ -21,7 +21,9 @@ The plugin adds one MCP server and has no code of its own. It starts the MKC+ en
 
 [The Agents page](https://mkcplus.com/agents.html) has the same setup for other agents.
 
-## Asking first
+## Turning it on, and asking first
+
+Agents are off on every device until you turn them on there: open the Agents panel with the Agents button in MKC+'s window, and turn on "Let agents use this device".
 
 The first time Claude uses MKC+, the MKC+ window on this PC asks you to allow it. Each device then asks before Claude first uses it, and, where the device can tell which app is in front, before it first uses each app there.
 
