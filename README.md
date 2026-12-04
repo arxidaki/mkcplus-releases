@@ -2,8 +2,6 @@
 
 Use one mouse and keyboard across your Windows PCs, Macs, Linux machines and Android devices on your local network, and copy & paste between them. Free beta, unlimited devices.
 
-Download it for Windows, Windows ARM, macOS (Apple silicon), Linux or Android (Android 10 or later) from [mkcplus.com](https://mkcplus.com).
-
 - Control any device from any device
 - Arrange devices to match your desk
 - Unlimited devices
@@ -11,11 +9,25 @@ Download it for Windows, Windows ARM, macOS (Apple silicon), Linux or Android (A
 - One-click pairing
 - Automatic reconnection, any kind of local network
 
+## Download
+
+Get MKC+ from [mkcplus.com](https://mkcplus.com) for Windows, Windows ARM, macOS (Apple silicon), Linux (.deb, .rpm or AppImage), Android (Android 10 or later, on Google Play or as an APK) and Android TV.
+
+This repository holds the installers, the Android app (`MKC+.apk`), the update files, which the app verifies by signature before installing, the apt and dnf repositories that update MKC+ on Linux, and the Claude Code plugins. Each [release](https://github.com/arxidaki/mkcplus-releases/releases) says what it changed. MKC+ is not open source: its source lives in a private repository.
+
 ## Agents
 
-Add MKC+ to Claude Code, Codex, Copilot and other AI agents, so they can see and use the devices of your MKC+ group: their screens, pointer, keyboard, clipboard and files. The engine of the installed app is the MCP server (`mkcplusd mcp`, over stdio), so there is nothing else to install, and the [Agents page](https://mkcplus.com/agents.html) gives the line for each agent.
+Add MKC+ to Claude Code, Codex, Copilot and other AI agents, so they can see and use the devices of your MKC+ group: their screens, pointer, keyboard, clipboard and files. The engine of the installed app is the MCP server (`mkcplusd mcp`, over stdio), so there is nothing else to install. The [Agents page](https://mkcplus.com/agents.html) gives the line for each agent.
 
-Add it on the device the agent runs on, with MKC+ installed there. The first time the agent uses MKC+, the MKC+ window on that device asks you to allow it. Each device then asks before the agent first uses it, and, where the device can tell which app is in front, before it first uses each app there. MKC+ sends nothing about agents anywhere: there is no account, relay or telemetry, and each device keeps its own record of what agents did there. What an agent sees, it sends to its own service, as with anything else you show it. On Android, agents can see and use a phone or tablet that has MKC+ from mkcplus.com.
+Agents are off on every device until you turn them on there: open the Agents panel with the Agents button in MKC+'s window, and turn on "Let agents use this device".
+
+Add MKC+ to your AI agent on the device the agent runs on, with MKC+ installed there. The first time the agent uses MKC+, the MKC+ window on that device asks you to allow it. Each device then asks before the agent first uses it, and, where the device can tell which app is in front, before it first uses each app there.
+
+MKC+ sends nothing about agents anywhere: there is no account, relay or telemetry, and each device keeps its own record of what agents did there. What an agent sees, it sends to its own service, as with anything else you show it.
+
+On Android, agents can see and use a phone or tablet that has MKC+ from mkcplus.com. The Google Play version has no support for agents.
+
+### Claude Code
 
 This repository is also a Claude Code plugin marketplace. On a Mac, run in a terminal:
 
@@ -27,7 +39,7 @@ On Windows the plugin is `mkcplus-windows` (run the lines in Command Prompt), an
 ## Questions
 
 **What is MKC+?**
-MKC+ is a free beta app for using one mouse and keyboard across your Windows PCs, Apple silicon Macs and Android phones, tablets and TVs on the same local network. Move the pointer past the edge of one screen and it appears on the next device, and the keyboard follows it. No device is the server: the mouse and keyboard of any PC or Mac can control any other device. An Android phone or tablet can control the others too: double-tap a device in its MKC+ window to open the Remote, a trackpad with a keyboard, and a mouse and keyboard connected to a tablet cross to the next screen as a computer's do. An Android TV is controlled only.
+MKC+ is a free beta app for using one mouse and keyboard across your Windows PCs, Apple silicon Macs, Linux machines and Android phones, tablets and TVs on the same local network. Move the pointer past the edge of one screen and it appears on the next device, and the keyboard follows it. No device is the server: the mouse and keyboard of any PC or Mac can control any other device. An Android phone or tablet can control the others too: double-tap a device in its MKC+ window to open the Remote, a trackpad with a keyboard, and a mouse and keyboard connected to a tablet cross to the next screen as a computer's do. An Android TV is controlled only.
 
 **Is it free?**
 Yes. MKC+ is a free beta: there is no paid version and no charge per device. It is not open source, and as a beta it comes as-is, without warranty.
@@ -61,5 +73,3 @@ The MKC+ installers are not signed with a commercial certificate, so Windows Sma
 
 **Does it collect any data?**
 MKC+ does not track you. No accounts, no IDs, no telemetry, no history. That's why your feedback is so precious and we'd love to hear from you.
-
-This repository holds the installers, the Android app (`MKC+.apk`) and the update files, which the app verifies by signature before installing. Each [release](https://github.com/arxidaki/mkcplus-releases/releases) says what it changed. The source lives in a private repository.
