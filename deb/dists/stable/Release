@@ -5,10 +5,10 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: MKC+ for Debian, Ubuntu, Mint and Pop!_OS
-Date: Sun, 20 Dec 2026 00:42:32 +0000
+Date: Fri, 25 Dec 2026 17:34:58 +0000
 MD5Sum:
- b76c041b79cab076a0ef56ba15dffe27 611 main/binary-amd64/Packages
- 9fcaf3f822d4f1fae3db485fa4821e57 419 main/binary-amd64/Packages.gz
+ 01516c811793b4268447737efb0597d4 611 main/binary-amd64/Packages
+ bf43688d0c017dbd3b22472531e5ad93 418 main/binary-amd64/Packages.gz
 SHA256:
- 8ebccd8f095a9ab1962492a301d1a5169e97dfd04334510043a0d4c13d7fc708 611 main/binary-amd64/Packages
- 1e81489683cfe4281f5f661e4be902298a2c398be7ed5aa40cca4a7c26a354a3 419 main/binary-amd64/Packages.gz
+ 55c077db36445b235e0834c35c5ac7dfb2e8d0c687b9fcd3b37e07021b02c501 611 main/binary-amd64/Packages
+ e6775f96eb65c2d31203830c6261f1bcba17cd6946decbb6c523a5f558bdbf9d 418 main/binary-amd64/Packages.gz
