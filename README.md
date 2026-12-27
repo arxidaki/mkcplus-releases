@@ -11,7 +11,7 @@ Use one mouse and keyboard across your Windows PCs, Macs, Linux machines and And
 
 ## Download
 
-Get MKC+ from [mkcplus.com](https://mkcplus.com) for Windows, Windows ARM, macOS (Apple silicon), Linux (.deb, .rpm or AppImage), Android (Android 10 or later, on Google Play or as an APK) and Android TV.
+Get MKC+ from [mkcplus.com](https://mkcplus.com) for Windows, Windows ARM, macOS (Apple silicon and Intel), Linux (.deb, .rpm or AppImage), Android (Android 10 or later, on Google Play or as an APK) and Android TV.
 
 This repository holds the installers, the Android app (`MKC+.apk`), the update files, which the app verifies by signature before installing, the apt and dnf repositories that update MKC+ on Linux, and the Claude Code plugins. Each [release](https://github.com/arxidaki/mkcplus-releases/releases) says what it changed. MKC+ is not open source: its source lives in a private repository.
 
@@ -39,13 +39,13 @@ On Windows the plugin is `mkcplus-windows` (run the lines in Command Prompt), an
 ## Questions
 
 **What is MKC+?**
-MKC+ is a free beta app for using one mouse and keyboard across your Windows PCs, Apple silicon Macs, Linux machines and Android phones, tablets and TVs on the same local network. Move the pointer past the edge of one screen and it appears on the next device, and the keyboard follows it. No device is the server: the mouse and keyboard of any PC or Mac can control any other device. An Android phone or tablet can control the others too: double-tap a device in its MKC+ window to open the Remote, a trackpad with a keyboard, and a mouse and keyboard connected to a tablet cross to the next screen as a computer's do. An Android TV is controlled only.
+MKC+ is a free beta app for using one mouse and keyboard across your Windows PCs, Macs, Linux machines and Android phones, tablets and TVs on the same local network. Move the pointer past the edge of one screen and it appears on the next device, and the keyboard follows it. No device is the server: the mouse and keyboard of any PC or Mac can control any other device. An Android phone or tablet can control the others too: double-tap a device in its MKC+ window to open the Remote, a trackpad with a keyboard, and a mouse and keyboard connected to a tablet cross to the next screen as a computer's do. An Android TV is controlled only.
 
 **Is it free?**
 Yes. MKC+ is a free beta: there is no paid version and no charge per device. It is not open source, and as a beta it comes as-is, without warranty.
 
 **Which systems does it work on?**
-Windows PCs (Intel or AMD, and ARM), Macs with Apple silicon, Linux PCs on Wayland (Ubuntu 22.04, Debian 12, Fedora 36 or newer), and Android phones, tablets and TVs (Android TV and Google TV) with Android 10 or later. Typing on an Android device from your keyboard needs Android 13 or later. It does not run on Intel Macs, or on a Linux desktop using X11.
+Windows PCs (Intel or AMD, and ARM), Macs (Apple silicon and Intel) with macOS 13 or later, Linux PCs on Wayland (Ubuntu 22.04, Debian 12, Fedora 36 or newer), and Android phones, tablets and TVs (Android TV and Google TV) with Android 10 or later. Typing on an Android device from your keyboard needs Android 13 or later. It does not run on a Linux desktop using X11.
 
 **Do I need an account or an internet connection?**
 No. MKC+ has no account, and nothing you type, copy or move goes through a server: your devices talk directly to each other on your local network. The internet is used only to download updates, which install automatically (on Android, Google Play installs them, or Android asks you to confirm), and to send feedback when you choose to.
