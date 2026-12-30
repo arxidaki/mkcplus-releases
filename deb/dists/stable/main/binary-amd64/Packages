@@ -1,15 +1,15 @@
 Package: mkcplus
-Version: 0.6.19
+Version: 0.6.20
 Section: utils
 Priority: optional
 Architecture: amd64
 Maintainer: MKC+ <hello@mkcplus.com>
-Installed-Size: 42276
+Installed-Size: 42300
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0, libsoup-3.0-0, libdbus-1-3
 Description: One mouse and keyboard across your devices
  MKC+ shares one mouse, keyboard and clipboard between the computers on your
  desk, over your own network. Move the pointer off the edge of one screen and
  it carries on from the edge of the next.
-Filename: pool/main/m/mkcplus/mkcplus_0.6.19_amd64.deb
-Size: 43268800
-SHA256: 072796c4c754860ea19d05bb9f5479e5922db1ce0de3a03a0e3ff796fbb72a52
+Filename: pool/main/m/mkcplus/mkcplus_0.6.20_amd64.deb
+Size: 43293888
+SHA256: 935b4e7f5007740d6a461b2ed8827cf8e91caebb3c0164a1247e90bd4fc01345
